@@ -1,0 +1,6 @@
+-Les controllers doivent etre dans le package controller
+-Les controllers doivent etre annnoté par mg.itu16.annotation.Controller
+-fonctionnement: on cherche les controller dans WEB-INF.classes.controller
+-pour declarer un input pour un field d'obejt, on utilise un separateur "."
+-on peut annoter les fields avec FieldAnnotation
+-Constructeur vide obligatoire dans les Model
